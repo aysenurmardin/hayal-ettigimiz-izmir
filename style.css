@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&family=Open+Sans:wght@400;600;700&display=swap');
+
+:root{--paper:#f3f0e7;--green:#1a3723;--ink:#212c26;--sage:#aac0a8;--olive:#888f2e;--nectar:#d28958}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 'Open Sans',sans-serif}
+a{color:inherit}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--olive);outline-offset:5px}
+h1,h2,h3{font-family:'Noto Serif',Georgia,serif;line-height:1.12;margin:0 0 .8rem}
+h1{font-size:clamp(2.75rem,7vw,6.1rem)}
+h2{font-size:clamp(2rem,4vw,3.2rem)}
+h3{font-size:1.4rem}
+.skip{position:absolute;left:1rem;top:-10rem;background:white;padding:.5rem;z-index:2}
+.skip:focus{top:1rem}
+.mast,footer{background:var(--green);color:var(--paper);display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.25rem max(5vw,1.25rem)}
+.brand{text-decoration:none;text-transform:uppercase;letter-spacing:.11em;font-weight:700}
+nav{display:flex;gap:clamp(.8rem,3vw,2.5rem);flex-wrap:wrap}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline}
+.hero{min-height:clamp(26rem,44vw,39rem);display:grid;align-items:end;padding:clamp(1.4rem,6vw,5rem);color:white;background:linear-gradient(90deg,#102619ed 0%,#102619b8 42%,#1026191a 100%),url('assets/gorsel-0.jpg') center/cover}
+.hero p{margin:0 0 1.35rem}
+.label{text-transform:uppercase;font-weight:700;letter-spacing:.15em;font-size:.77rem}
+.hero .label{color:#f4be9b}
+.button{display:inline-flex;gap:1.15rem;align-items:center;text-decoration:none;background:var(--nectar);color:#18261a;padding:.7rem 1.15rem;font-weight:700;border-radius:.25rem}
+.button:hover{background:#efab81}
+.credit{font-size:.8rem;margin:.6rem 5vw;color:#4c584d}
+.section{width:min(90%, 70rem);margin:3.8rem auto}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{display:flex;flex-direction:column;background:#e3e9dc;text-decoration:none}
+.card:hover h3{text-decoration:underline}
+.card img{width:100%;height:clamp(11rem,21vw,17rem);object-fit:cover;object-position:center 38%}
+.card div{padding:1.15rem}
+.card p{margin:0}
+.section .credit{margin:.6rem 0}
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin:1rem 0}
+.filters button{font:inherit;color:var(--green);border:1px solid var(--green);border-radius:.25rem;background:transparent;padding:.35rem .8rem;cursor:pointer}
+.filters [aria-pressed=true]{background:var(--green);color:white}
+.filters [aria-pressed=true]::before{content:'✓ ';color:var(--sage)}
+.episodes{padding:0;list-style:none;border-top:1px solid var(--sage)}
+.episodes li{border-bottom:1px solid var(--sage)}
+.episodes a{display:flex;justify-content:space-between;padding:.75rem 0;text-decoration:none;font-weight:700}
+.episodes a:hover{text-decoration:underline}
+.about p{max-width:70ch}
+.feature{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:center;margin:2rem 0}
+.feature img{width:100%;height:clamp(12rem,28vw,24rem);object-fit:cover}
+.feature h1{font-size:clamp(2rem,5vw,4rem)}
+.status{border-left:.24rem solid var(--nectar);padding-left:.65rem}
+details{border-top:1px solid var(--sage);padding:.7rem 0}
+summary{cursor:pointer;font-weight:700}
+.detail section{margin-top:2rem}
+@media(max-width:700px){.mast{align-items:flex-start;flex-direction:column}.cards,.feature{grid-template-columns:1fr}.card img{height:15rem}.section{margin:2.4rem auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
